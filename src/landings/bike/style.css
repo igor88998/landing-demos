@@ -1,0 +1,57 @@
+@font-face { font-family: Sofia Sans Extra Condensed; src: url(../../fonts/sofia-sans-xc.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; }
+@font-face { font-family: Sofia Sans; src: url(../../fonts/sofia-sans.woff2) format("woff2"); font-weight: 1 1000; font-display: swap; }
+/* Запасні шрифти тієї ж ширини: поки вантажаться основні, сторінка не стрибає */
+@font-face { font-family: Narrow Fallback; src: local("Arial Bold"), local("Arial-BoldMT"); size-adjust: 62%; }
+@font-face { font-family: Body Fallback; src: local("Arial"), local("ArialMT"); size-adjust: 92%; }
+:root { --bg: #ff6f43; --ink: #14211d; --accent: #14211d; --accent-hover: #0b4a3e; --on-accent: #fff; --line: #a3b0ab; --error: #b3261e; --focus: #0b4a3e; --radius: 1rem; --display: "Sofia Sans Extra Condensed", "Narrow Fallback"; --body: "Sofia Sans", "Body Fallback"; }
+/* ss01: звичні для України форми літер, за замовчуванням у шрифті болгарські */
+body[data-landing] * { font-feature-settings: "ss01"; }
+body { overflow-x: hidden; }
+h1 { font-size: clamp(3.75rem, 8.6vw, 8rem); font-weight: 900; line-height: .86; letter-spacing: -.015em; min-height: 3lh; }
+.quiz { display: grid; gap: 1.5rem; padding-block: 1.25rem 0; }
+.brand { margin-bottom: 1.25rem; font: 800 1.75rem/1 var(--display), sans-serif; }
+.quiz__intro > p:not(.brand) { max-width: 27rem; margin-top: 1.25rem; font-size: 1.1875rem; font-weight: 500; }
+.bike { width: 100%; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.bike .tyre { stroke-width: 18; }
+.bike .rim { stroke-width: 2.5; }
+.bike .frame { stroke: #0b4a3e; stroke-width: 15; }
+.bike .saddle { stroke-width: 20; }
+.bike .road { stroke-width: 4; stroke-dasharray: 60 34; stroke-dashoffset: calc(var(--turns, 1) * -376px); transition: stroke-dashoffset 1.2s cubic-bezier(.3, .7, .2, 1); }
+.bike .spin { transform-box: fill-box; transform-origin: center; rotate: calc(var(--turns, 1) * 1turn); transition: rotate 1.2s cubic-bezier(.3, .7, .2, 1); }
+.bike [data-part] { cursor: pointer; pointer-events: all; transition: stroke .25s; }
+.bike [data-part]:hover,.bike .is-active { stroke: #fff; }
+.bike .frame,.bike .saddle,.bike .road { pointer-events: none; }
+.tooltip { position: fixed; z-index: 2; top: var(--y); left: var(--x); padding: .6rem 1rem; border-radius: var(--radius); background: var(--ink); color: #fff; line-height: 1.3; white-space: nowrap; pointer-events: none; translate: -50% calc(-100% - 1.1rem); }
+.tooltip::after { content: ""; position: absolute; top: calc(100% - .4rem); left: 50%; width: .8rem; aspect-ratio: 1; background: inherit; rotate: 45deg; translate: -50%; }
+.tooltip b,.tooltip span { display: block; }
+.tooltip span { font-size: .875rem; }
+.quiz__card { align-self: center; padding: clamp(1.25rem, 3.5vw, 2.5rem); border-radius: 2rem; background: #fff; box-shadow: 0 2rem 4rem #7a23062e; }
+.progress { margin-bottom: .6rem; font-weight: 600; }
+.bar { display: none; height: .625rem; margin-bottom: 1.75rem; overflow: hidden; border-radius: 1rem; background: #e6ebe9; }
+.is-quiz .bar { display: block; }
+.bar i { display: block; height: 100%; border-radius: 1rem; background: var(--bg); transform: scaleX(var(--progress, 0)); transform-origin: left; transition: transform .6s cubic-bezier(.3, .7, .2, 1); }
+.step + .step { margin-top: 2rem; }
+.is-quiz .step { margin-top: 0; }
+.is-moving .step { animation: step-in .35s ease-out; }
+@keyframes step-in { from { opacity: 0; translate: 1.5rem 0; } }
+legend { margin-bottom: 1.25rem; padding: 0; font: 900 clamp(2.5rem, 5vw, 3.5rem)/.95 var(--display), sans-serif; }
+legend:focus { outline: 0; }
+.choices { display: grid; gap: .625rem; }
+.choices label { position: relative; cursor: pointer; }
+.choices input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.choices span { display: flex; align-items: center; gap: .9rem; min-height: 3.75rem; padding: .75rem 1.1rem; border-radius: var(--radius); background: #eef2f0; font-size: 1.125rem; font-weight: 600; transition: background .2s, color .2s; }
+.choices svg { flex: none; width: 2rem; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+.choices label:hover span { background: #dce4e1; }
+.choices input:checked + span { background: var(--ink); color: #fff; }
+.choices input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
+.lead-form .button { width: 100%; margin-top: .5rem; }
+.back { min-height: 2.75rem; margin-top: .75rem; padding: .5rem 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.success h3 { margin-bottom: .75rem; font-size: 3rem; font-weight: 900; line-height: .95; }
+.footer { padding-block: 1.25rem; }
+@media (min-width: 60rem) {
+.quiz { grid-template: "intro card" auto "bike card" 1fr / minmax(0, 1.4fr) minmax(0, 1fr); gap: 1rem 4rem; min-height: calc(100vh - 6.5rem); }
+.quiz__intro { grid-area: intro; }
+.quiz__card { grid-area: card; }
+.bike { grid-area: bike; width: min(100%, 82vh); align-self: end; }
+.quiz__intro > p:not(.brand) { margin-top: .9rem; }
+}

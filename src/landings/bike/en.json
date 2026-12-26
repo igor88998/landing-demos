@@ -1,0 +1,76 @@
+{
+  "title": "Spytsia: bike repair at your door (demo)",
+  "description": "Demo pre-landing page: a quiz for booking a mobile bike repair.",
+  "demoNote": "Demo project: the workshop is fictional and requests are not sent anywhere.",
+  "languageLabel": "Page language",
+  "brand": "Spytsia",
+  "heading": "We repair your bicycle right at your door",
+  "lead": "Two answers tell the mechanic which parts and tools to bring.",
+  "progress": "Step {n} of {total}",
+  "back": "Back",
+  "questions": [
+    {
+      "name": "part",
+      "title": "What is broken?",
+      "options": [
+        [
+          "wheel",
+          "Wheel or tyre"
+        ],
+        [
+          "brakes",
+          "Brakes"
+        ],
+        [
+          "drivetrain",
+          "Chain or gears"
+        ],
+        [
+          "unknown",
+          "Not sure, I need a check"
+        ]
+      ]
+    },
+    {
+      "name": "urgency",
+      "title": "When should we come?",
+      "options": [
+        [
+          "today",
+          "Today"
+        ],
+        [
+          "week",
+          "This week"
+        ],
+        [
+          "later",
+          "No rush"
+        ]
+      ]
+    }
+  ],
+  "form": {
+    "title": "Where can we call you?",
+    "name": {
+      "label": "Name",
+      "error": "Enter your name, at least 2 letters"
+    },
+    "phone": {
+      "label": "Phone",
+      "hint": "The mechanic calls with a price before the visit",
+      "error": "Check the number: it needs 9 to 15 digits"
+    },
+    "submit": "Book a mechanic",
+    "busy": "Sending…",
+    "error": "The request was not sent. Check your connection and try again.",
+    "successTitle": "The form works",
+    "successText": "This is a demo, so the data stayed in your browser. On a live page the CRM would receive this request:"
+  },
+  "footer": "A demo pre-landing page by Igor Makoviichuk. The Spytsia workshop does not exist.",
+  "homeLabel": "All demos",
+  "tooltip": {
+    "pick": "Click to choose",
+    "picked": "Selected"
+  }
+}

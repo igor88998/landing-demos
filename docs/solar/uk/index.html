@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дахове: сонячні панелі для приватного будинку (демо)</title>
+<meta name="description" content="Демо-лендинг: розрахунок сонячних панелей для приватного будинку.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1b2b">
+<link rel="icon" href="data:,">
+<link rel="preload" href="../../fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/golos.woff2" as="font" type="font/woff2" crossorigin>
+<style>@view-transition{navigation: auto;}*,*::before,*::after{box-sizing: border-box;}body,h1,h2,h3,p,ol,ul,dl,dd,fieldset,figure,pre{margin: 0;padding: 0;}html{-webkit-text-size-adjust: 100%;scroll-behavior: smooth;}body{background: var(--bg);color: var(--ink);font: 400 1.0625rem/1.55 var(--body),system-ui,sans-serif;-webkit-font-smoothing: antialiased;}h1,h2,h3{font-family: var(--display),system-ui,sans-serif;text-wrap: balance;}svg{display: block;max-width: 100%;}fieldset{border: 0;min-width: 0;}a{color: inherit;text-underline-offset: .2em;}:focus-visible{outline: 3px solid var(--focus);outline-offset: 3px;}[hidden]{display: none !important;}.wrap{width: min(100% - 2.5rem,76rem);margin-inline: auto;}.section{padding-block: clamp(4rem,9vw,8rem);}.demo-bar{display: flex;flex-wrap: wrap;justify-content: space-between;gap: .25rem 1.5rem;padding: .6rem 1.25rem;background: var(--ink);color: #fff;font-size: .875rem;}.demo-bar nav{display: flex;gap: 1.25rem;}.button{display: inline-flex;align-items: center;justify-content: center;min-height: 3.5rem;padding: .8rem 1.75rem;border: 0;border-radius: 99rem;background: var(--accent);color: var(--on-accent);font: 600 1.0625rem/1.3 var(--body),sans-serif;text-align: center;text-decoration: none;cursor: pointer;transition: background .2s,transform .2s;}.button:hover{background: var(--accent-hover);}.button:active{transform: scale(.98);}.button[disabled]{opacity: .6;cursor: progress;}.field{margin-bottom: 1rem;}.field label{display: block;margin-bottom: .35rem;font-weight: 600;}.field input{width: 100%;min-height: 3.5rem;padding: .7rem 1.1rem;border: 1.5px solid var(--line);border-radius: var(--radius);background: #fff;color: var(--ink);font: inherit;transition: border-color .2s;}.field input:hover{border-color: var(--ink);}.field__note{margin-top: .35rem;font-size: .875rem;}.field__note:empty{display: none;}[aria-invalid="true"]{border-color: var(--error) !important;}[aria-invalid="true"] ~ .field__note,.form-error{color: var(--error);}.form-error:not(:empty){margin-top: .75rem;}.trap{position: absolute;left: -9999px;}.success{outline: 0;}.success pre{margin-top: 1rem;padding: 1rem;overflow-x: auto;border-radius: var(--radius);background: var(--ink);color: #fff;font: .8125rem/1.5 ui-monospace,Menlo,monospace;}.faq details{border-top: 1.5px solid var(--line);}.faq details:last-child{border-bottom: 1.5px solid var(--line);}.faq summary{display: flex;justify-content: space-between;gap: 1rem;padding: 1.4rem 0;font-size: 1.1875rem;font-weight: 600;list-style: none;cursor: pointer;}.faq summary::-webkit-details-marker{display: none;}.faq summary::after{content: "+";font-size: 1.75rem;font-weight: 400;line-height: 1;transition: rotate .25s;}.faq [open] summary::after{rotate: 45deg;}.faq p{max-width: 42rem;padding-bottom: 1.5rem;}.footer{padding-block: 2rem;font-size: .875rem;}@media (prefers-reduced-motion: reduce){@view-transition{navigation: none;}*,*::before,*::after{animation: none !important;transition: none !important;scroll-behavior: auto !important;}}@font-face{font-family: Unbounded;src: url(../../fonts/unbounded.woff2) format("woff2");font-weight: 200 900;font-display: swap;}@font-face{font-family: Golos;src: url(../../fonts/golos.woff2) format("woff2");font-weight: 400 900;font-display: swap;}:root{--bg: #fff;--ink: #0b1b2b;--accent: #ffc21a;--accent-hover: #ffd050;--on-accent: #0b1b2b;--line: #a9b8c5;--error: #b3261e;--focus: #1f6fb2;--radius: 1rem;--display: Unbounded;--body: Golos;}h1{font-size: clamp(2.1rem,4.6vw,3.9rem);font-weight: 600;line-height: 1.08;letter-spacing: -.03em;min-height: 3lh;}h2{font-size: clamp(1.75rem,3.6vw,3rem);font-weight: 500;line-height: 1.12;letter-spacing: -.03em;}h3{font-size: 1.1875rem;font-weight: 500;line-height: 1.3;}.split{display: grid;gap: 2rem;}.hero{position: relative;isolation: isolate;overflow: hidden;background: linear-gradient(#7fc0ee,#c9e6f7 55%,#fff1cc);}.sun{position: absolute;z-index: -2;top: calc(42% - var(--sun,.25) * 34%);right: calc(4% + var(--sun,.25) * 26%);width: clamp(7rem,14vw,12rem);aspect-ratio: 1;border-radius: 50%;background: var(--accent);box-shadow: 0 0 0 2.5rem #ffd86833,0 0 0 6rem #ffd86826,0 0 8rem 3rem #ffe59a;transition: top .5s,right .5s;}.hills{position: absolute;z-index: -1;inset: auto 0 0;width: 100%;height: 12rem;}.hero__grid{display: grid;gap: 1.5rem;padding-block: 1.5rem 2rem;}.brand{margin-bottom: clamp(1.75rem,5vw,4rem);font: 700 1.25rem/1 var(--display),sans-serif;}.lead{max-width: 34rem;min-height: 4lh;margin-top: 1.25rem;font-size: 1.1875rem;}.panel{fill: #a84a34;}.panel--on{fill: url(#cell);stroke: #8fc1ee;stroke-width: 1.5;animation: panel-in .35s ease-out;}@keyframes panel-in{from{opacity: 0;translate: 0 -14px;}}.calc{padding: clamp(1.25rem,3vw,2rem);border-radius: 1.75rem;background: #fff;box-shadow: 0 1.5rem 4rem #0b1b2b2e;}.calc label{display: block;font-weight: 600;}.calc__usage{display: block;margin-top: .25rem;}.calc__usage b{font: 600 clamp(2.5rem,5vw,3.5rem)/1.15 var(--display),sans-serif;letter-spacing: -.04em;font-variant-numeric: tabular-nums;}.calc input{width: 100%;height: 2.75rem;margin: 0;background: none;cursor: pointer;-webkit-appearance: none;appearance: none;}.calc input::-webkit-slider-runnable-track{height: .75rem;border-radius: 1rem;background: linear-gradient(90deg,var(--accent) var(--fill,25%),#e3eaf0 var(--fill,25%));}.calc input::-moz-range-track{height: .75rem;border-radius: 1rem;background: linear-gradient(90deg,var(--accent) var(--fill,25%),#e3eaf0 var(--fill,25%));}.calc input::-webkit-slider-thumb{width: 2rem;height: 2rem;margin-top: -.625rem;border: .5rem solid var(--ink);border-radius: 50%;background: #fff;-webkit-appearance: none;}.calc input::-moz-range-thumb{width: 2rem;height: 2rem;border: .5rem solid var(--ink);border-radius: 50%;background: #fff;}.calc dl{display: grid;grid-template-columns: repeat(3,auto);justify-content: space-between;gap: .75rem;margin: .5rem 0 1.25rem;}.calc dt{font-size: .875rem;}.calc dd b{font-size: 1.625rem;font-variant-numeric: tabular-nums;}.calc .button{width: 100%;}.calc__note{margin-top: 1rem;font-size: .875rem;line-height: 1.45;}.year{background: var(--ink);color: #fff;}.year__text{max-width: 34rem;font-size: 1.1875rem;}.year__facts{display: flex;flex-wrap: wrap;gap: 1.5rem 3rem;margin-top: 1.75rem;}.year__facts b{color: var(--accent);font: 500 2rem/1.2 var(--display),sans-serif;letter-spacing: -.03em;font-variant-numeric: tabular-nums;}.chart{position: relative;margin-top: clamp(2.5rem,6vw,4.5rem);}.chart ol{display: grid;grid-template-columns: repeat(12,1fr);gap: clamp(.25rem,1vw,1rem);height: clamp(12rem,26vw,20rem);list-style: none;}.chart li{display: flex;flex-direction: column;justify-content: flex-end;min-width: 0;text-align: center;}.chart i{position: relative;flex: 1;}.chart i::before{content: "";position: absolute;inset: auto 0 0;height: calc(var(--value,0) * 100%);border-radius: clamp(.25rem,1vw,.75rem) clamp(.25rem,1vw,.75rem) 0 0;background: linear-gradient(var(--accent),#ff9d2e);transition: height .4s cubic-bezier(.2,.8,.2,1);}.chart span{height: 2rem;padding-top: .5rem;font-size: clamp(.6875rem,1.6vw,.9375rem);}.chart::after{content: "";position: absolute;inset: auto 0 calc(2rem + (100% - 2rem) * var(--usage,0));border-top: 2px dashed #fff;transition: bottom .4s cubic-bezier(.2,.8,.2,1);}.legend{display: flex;flex-wrap: wrap;gap: .5rem 2rem;margin-top: 1.25rem;font-size: .9375rem;}.legend span::before{content: "";display: inline-block;width: 1.5rem;margin-right: .6rem;vertical-align: middle;}.legend__bar::before{height: .75rem;border-radius: .2rem;background: var(--accent);}.legend__line::before{border-top: 2px dashed #fff;}.year__note{margin-top: .5rem;font-size: .875rem;}.steps{display: grid;gap: 1rem;margin-top: clamp(2rem,5vw,3.5rem);list-style: none;counter-reset: step;}.steps li{counter-increment: step;display: flex;flex-direction: column;min-height: 15rem;padding: 1.75rem;border-radius: 1.75rem;background: #dceefa;}.steps li:nth-child(2){background: #a9d5f3;}.steps li:nth-child(3){background: var(--accent);}.steps li::before{content: counter(step);margin-bottom: auto;font: 500 3.5rem/1 var(--display),sans-serif;letter-spacing: -.05em;}.steps h3{margin: 2rem 0 .5rem;}.included ul{list-style: none;}.included li{display: grid;gap: .25rem 2rem;padding-block: 1.4rem;border-top: 1.5px solid var(--line);}.included li:last-child{border-bottom: 1.5px solid var(--line);}.order{display: grid;gap: 2rem;margin: 0 clamp(.5rem,1.5vw,1.25rem);padding: clamp(1.5rem,6vw,5rem);border-radius: 2rem;background: linear-gradient(150deg,#ffd75c,#ffab2e);scroll-margin-top: 1rem;}.order p{max-width: 28rem;}.order h2{margin-bottom: 1.25rem;}.order__card{padding: clamp(1.25rem,3vw,2.25rem);border-radius: 1.75rem;background: #fff;}.order__card h3{margin-bottom: .5rem;}.order .button{width: 100%;margin-top: .5rem;background: var(--ink);color: #fff;}.order .button:hover{background: #1d3d5f;}@media (min-width: 40rem){.included li{grid-template-columns: 1fr 1.4fr;}}@media (min-width: 48rem){.steps{grid-template-columns: repeat(3,1fr);}}@media (min-width: 60rem){.lead{min-height: 0;}.split{grid-template-columns: 1fr 1.35fr;gap: 4rem;}.hero__grid{grid-template: "copy scene" auto "calc scene" 1fr / minmax(0,1fr) minmax(0,1.15fr);gap: 2rem 3.5rem;min-height: calc(100vh - 2.75rem);padding-block: 2rem 3rem;}.hills{height: 34%;}.hero__copy{grid-area: copy;}.hero__copy h1{width: 130%;}.hero__scene{grid-area: scene;align-self: end;margin-right: -4%;}.calc{grid-area: calc;align-self: end;max-width: 29rem;}.order{grid-template-columns: 1fr 1fr;gap: 4rem;}}</style>
+<script src="../app.js" defer blocking="render"></script>
+</head>
+<body data-landing="solar">
+<div class="demo-bar"><p>Демо-проєкт: компанія вигадана, заявки нікуди не надсилаються.</p><nav aria-label="Мова сторінки"><a href="../../index.html" lang="uk">Усі демо</a><a href="../en/index.html" lang="en" hreflang="en" data-language-link>English</a></nav></div>
+
+<header class="hero">
+<div class="sun" aria-hidden="true"></div>
+<svg class="hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path fill="#a9cf9f" d="M0 130C260 20 470 60 720 120s470 60 720-50v230H0z"/><path fill="#5fa27a" d="M0 210c300-70 560-60 820-20s420 30 620-20v130H0z"/></svg>
+<div class="wrap hero__grid">
+<div class="hero__copy">
+<p class="brand">Дахове</p>
+<h1>Сонячні панелі рівно під ваше споживання</h1>
+<p class="lead">Подивіться в рахунок за світло, пересуньте повзунок і дізнайтеся, скільки панелей потрібно вашому дому.</p>
+</div>
+<div class="hero__scene">
+<svg class="house" viewBox="0 0 640 470" aria-hidden="true">
+<defs><linearGradient id="cell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f7fc4"/><stop offset=".5" stop-color="#1b4f8a"/><stop offset="1" stop-color="#0f2f57"/></linearGradient></defs>
+<path fill="#dfe7ee" d="M74 262 124 104l52 158v190H74z"/>
+<path fill="#fff" d="M176 256h372v196H176z"/>
+<path fill="#d3dde6" d="M176 256h372v16H176z"/>
+<path fill="#8f3f2c" d="M430 52h38v56h-38z"/>
+<path fill="#c4583f" d="M112 88h390l74 178H186z"/>
+<path fill="#8f3f2c" d="m112 88-52 178h14l45-150 62 150h5z"/>
+<g transform="translate(133 101) skewX(22.4)"><rect class="panel" x="0" y="0" width="41" height="44" rx="3"/><rect class="panel" x="45" y="0" width="41" height="44" rx="3"/><rect class="panel" x="90" y="0" width="41" height="44" rx="3"/><rect class="panel" x="135" y="0" width="41" height="44" rx="3"/><rect class="panel" x="180" y="0" width="41" height="44" rx="3"/><rect class="panel" x="225" y="0" width="41" height="44" rx="3"/><rect class="panel" x="270" y="0" width="41" height="44" rx="3"/><rect class="panel" x="315" y="0" width="41" height="44" rx="3"/><rect class="panel" x="0" y="48" width="41" height="44" rx="3"/><rect class="panel" x="45" y="48" width="41" height="44" rx="3"/><rect class="panel" x="90" y="48" width="41" height="44" rx="3"/><rect class="panel" x="135" y="48" width="41" height="44" rx="3"/><rect class="panel" x="180" y="48" width="41" height="44" rx="3"/><rect class="panel" x="225" y="48" width="41" height="44" rx="3"/><rect class="panel" x="270" y="48" width="41" height="44" rx="3"/><rect class="panel" x="315" y="48" width="41" height="44" rx="3"/><rect class="panel" x="0" y="96" width="41" height="44" rx="3"/><rect class="panel" x="45" y="96" width="41" height="44" rx="3"/><rect class="panel" x="90" y="96" width="41" height="44" rx="3"/><rect class="panel" x="135" y="96" width="41" height="44" rx="3"/><rect class="panel" x="180" y="96" width="41" height="44" rx="3"/><rect class="panel" x="225" y="96" width="41" height="44" rx="3"/><rect class="panel" x="270" y="96" width="41" height="44" rx="3"/><rect class="panel" x="315" y="96" width="41" height="44" rx="3"/></g>
+<path fill="#0b1b2b" d="M330 330h66v122h-66z"/><circle cx="384" cy="394" r="4" fill="#ffc21a"/>
+<g fill="#ffe08a" stroke="#0b1b2b" stroke-width="5"><path d="M218 322h76v66h-76zM432 322h76v66h-76z"/><path d="M256 322v66M470 322v66" fill="none"/></g>
+<g fill="#2f7d5b"><circle cx="596" cy="372" r="42"/><circle cx="572" cy="408" r="30"/><path d="M590 400h12v52h-12z" fill="#5b3a29"/></g>
+</svg></div>
+
+<div class="calc">
+<label for="usage">Скільки електрики ви витрачаєте за місяць?</label>
+<output class="calc__usage" for="usage"><b data-out="usage">300</b> кВт·год</output>
+<input id="usage" type="range" name="usage" min="100" max="1000" step="50" value="300" form="lead">
+<dl><div><dt>Панелей</dt><dd><b data-out="count">–</b> шт.</dd></div><div><dt>Потужність</dt><dd><b data-out="power">–</b> кВт</dd></div><div><dt>Площа даху</dt><dd><b data-out="area">–</b> м²</dd></div></dl>
+<a class="button" href="#form">Замовити розрахунок</a>
+<p class="calc__note">Орієнтовно: 1 кВт панелей дає близько 1150 кВт·год на рік. Точна цифра залежить від регіону, нахилу й тіні.</p>
+</div>
+</div>
+</header>
+<main>
+
+<section class="year"><div class="wrap section">
+<div class="split"><h2>Літо працює на зиму</h2><div>
+<p class="year__text">Влітку панелі дають більше, ніж ви витрачаєте, взимку менше. За рік система покриває вказане споживання.</p>
+<dl class="year__facts"><div><dt>Липень</dt><dd><b data-out="best">–</b> кВт·год</dd></div><div><dt>Грудень</dt><dd><b data-out="worst">–</b> кВт·год</dd></div></dl>
+</div></div>
+<div class="chart" data-chart aria-hidden="true">
+<ol><li><i></i><span>Січ</span></li><li><i></i><span>Лют</span></li><li><i></i><span>Бер</span></li><li><i></i><span>Кві</span></li><li><i></i><span>Тра</span></li><li><i></i><span>Чер</span></li><li><i></i><span>Лип</span></li><li><i></i><span>Сер</span></li><li><i></i><span>Вер</span></li><li><i></i><span>Жов</span></li><li><i></i><span>Лис</span></li><li><i></i><span>Гру</span></li></ol>
+</div>
+<p class="legend"><span class="legend__bar">Виробіток панелей</span><span class="legend__line">Ваше споживання за місяць</span></p>
+<p class="year__note">Розподіл по місяцях орієнтовний.</p>
+</div></section>
+
+<section class="section wrap">
+<h2>Від заявки до електрики</h2>
+<ol class="steps"><li><h3>Розмова телефоном</h3><p>Уточнюємо споживання, тип даху й адресу.</p></li><li><h3>Огляд даху</h3><p>Інженер міряє дах, перевіряє проводку й тінь від дерев.</p></li><li><h3>Монтаж і запуск</h3><p>Ставимо панелі, підключаємо інвертор і показуємо, як стежити за виробітком.</p></li></ol>
+</section>
+<section class="wrap split included">
+<h2>Що входить у ціну</h2>
+<ul><li><h3>Проєкт</h3><p>Схема розміщення панелей на вашому даху.</p></li><li><h3>Обладнання</h3><p>Панелі, інвертор, кріплення та кабелі.</p></li><li><h3>Монтаж</h3><p>Робота бригади й прибирання після неї.</p></li><li><h3>Застосунок</h3><p>Виробіток і споживання видно в телефоні.</p></li></ul>
+</section>
+
+<section class="section wrap split">
+<h2>Запитання перед встановленням</h2>
+<div class="faq"><details><summary>Чи працюють панелі взимку?</summary><p>Так, але виробляють менше: день коротший, а сонце нижче. Калькулятор рахує середнє за рік.</p></details><details><summary>Чи буде світло, коли вимкнуть мережу?</summary><p>Лише якщо в системі є акумулятор і гібридний інвертор. Скажіть про це під час дзвінка, і ми додамо їх у розрахунок.</p></details><details><summary>Який дах підходить?</summary><p>Скатний або плоский, якщо він витримує вагу панелей. Це інженер перевіряє під час огляду.</p></details></div>
+</section>
+<section class="order" id="form">
+<div><h2>Замовте точний розрахунок</h2><p>Залиште номер. Разом із заявкою ми отримаємо споживання, яке ви вказали в калькуляторі.</p></div>
+<div class="order__card">
+<form class="lead-form" id="lead" data-lead-form data-endpoint="" novalidate>
+
+<div class="field">
+<label for="name">Ім’я</label>
+<input id="name" name="name" required aria-describedby="name-note" type="text" autocomplete="name" maxlength="60">
+<p class="field__note" id="name-note" data-hint="" data-error="Вкажіть ім’я, щонайменше 2 літери"></p>
+</div>
+<div class="field">
+<label for="phone">Телефон</label>
+<input id="phone" name="phone" required aria-describedby="phone-note" type="tel" autocomplete="tel" inputmode="tel" maxlength="24">
+<p class="field__note" id="phone-note" data-hint="Наприклад, +380 67 123 45 67" data-error="Перевірте номер: потрібно від 9 до 15 цифр">Наприклад, +380 67 123 45 67</p>
+</div>
+<div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="button" type="submit" data-busy="Надсилаємо…">Замовити розрахунок</button>
+<p class="form-error" role="alert" data-form-error="Заявка не надіслалася. Перевірте інтернет і спробуйте ще раз."></p></form>
+<div class="success" data-success tabindex="-1" hidden>
+<h3>Форма працює</h3>
+<p>Це демо, тож дані залишилися у вашому браузері. На робочому лендингу CRM отримала б таку заявку:</p>
+<pre data-payload></pre>
+</div></div>
+</section>
+</main>
+<footer class="footer wrap"><p>Демо-лендинг Ігоря Маковійчука. «Дахове» не існує.</p></footer>
+</body>
+</html>

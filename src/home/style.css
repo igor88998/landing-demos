@@ -1,0 +1,51 @@
+@font-face { font-family: Unbounded; src: url(fonts/unbounded.woff2) format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: Golos; src: url(fonts/golos.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+*,*::before,*::after { box-sizing: border-box; }
+body,h1,h2,p,dl,dd { margin: 0; }
+body { background: #fff; color: #0b1b2b; font: 400 1.0625rem/1.5 Golos, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+h1,h2 { font-family: Unbounded, system-ui, sans-serif; font-weight: 500; letter-spacing: -.03em; text-wrap: balance; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #0b1b2b; outline-offset: 4px; border-radius: .25rem; }
+svg { display: block; width: 100%; overflow: visible; }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; padding: 1.5rem clamp(1.25rem, 3vw, 2.5rem); }
+h1 { font-size: clamp(1.25rem, 2.4vw, 1.75rem); line-height: 1.2; }
+h1 span { font-weight: 300; }
+.demos { display: flex; flex-direction: column; gap: .75rem; padding-inline: .75rem; }
+.demo { position: relative; display: flex; flex: 1 1 0; flex-direction: column; justify-content: space-between; min-width: 0; min-height: 34rem; overflow: hidden; border-radius: 2rem; transition: flex-grow .6s cubic-bezier(.2, .8, .2, 1); }
+.demo--solar { background: linear-gradient(#7fc0ee, #c9e6f7 60%, #fff1cc); }
+.demo--bike { background: #ff6f43; color: #14211d; }
+.demo__copy { padding: clamp(1.5rem, 3vw, 2.75rem); }
+.demo h2 { font-size: clamp(1.75rem, 3.6vw, 3.25rem); line-height: 1.08; }
+.demo h2 a { text-decoration: none; }
+.demo h2 a::after { content: ""; position: absolute; inset: 0; }
+.demo__copy > p { max-width: 25rem; margin-top: 1rem; }
+.demo__links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.demo__open { padding: .75rem 1.5rem; border-radius: 99rem; background: #0b1b2b; color: #fff; font-weight: 600; transition: background .2s, color .2s; }
+.demo:hover .demo__open { background: #fff; color: #0b1b2b; }
+.demo__links a { position: relative; padding-block: .6rem; }
+.demo__art { width: min(82%, 38rem); margin: 0 auto; transition: translate .6s cubic-bezier(.2, .8, .2, 1); }
+.demo--solar::before { content: ""; position: absolute; right: 10%; bottom: 36%; width: 5rem; aspect-ratio: 1; border-radius: 50%; background: #ffc21a; box-shadow: 0 0 0 2rem #ffd86833, 0 0 5rem 2rem #ffe59a; transition: translate .8s cubic-bezier(.2, .8, .2, 1); }
+.demo--solar::after { content: ""; position: absolute; inset: auto -10% -4.5rem; height: 8rem; border-radius: 50% 50% 0 0; background: #5fa27a; }
+.demo--solar .demo__art { position: relative; z-index: 1; margin-bottom: 1.75rem; pointer-events: none; }
+.demo--solar:hover::before { translate: -2rem -3rem; }
+.panel { fill: #a84a34; }
+.panel--on { fill: url(#cell); stroke: #8fc1ee; stroke-width: 1.5; }
+.bike { fill: none; stroke: #14211d; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.bike .tyre { stroke-width: 18; }
+.bike .rim { stroke-width: 2.5; }
+.bike .frame { stroke: #0b4a3e; stroke-width: 15; }
+.bike .saddle { stroke-width: 20; }
+.bike .road { stroke-width: 4; stroke-dasharray: 60 34; }
+.bike .spin { transform-box: fill-box; transform-origin: center; transition: rotate 1.2s cubic-bezier(.3, .7, .2, 1); }
+.demo--bike .demo__art { padding-bottom: 1.75rem; }
+.demo--bike:hover .spin { rotate: 1turn; }
+.demo--bike:hover .demo__art { translate: 1.5rem 0; }
+.facts { display: grid; gap: 2.5rem; padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 3vw, 2.5rem); }
+.facts h2 { font-size: clamp(1.75rem, 3.6vw, 3rem); line-height: 1.12; }
+.facts dl { display: grid; gap: 2rem 3rem; }
+.facts dt { margin-bottom: .35rem; font-size: 1.1875rem; font-weight: 600; }
+.facts dd { max-width: 28rem; }
+.foot { padding: 1.5rem clamp(1.25rem, 3vw, 2.5rem); border-top: 1.5px solid #d5dde4; }
+@media (min-width: 40rem) { .facts dl { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 60rem) { .demos { flex-direction: row; } .demo--solar::before { bottom: 44%; width: 7rem; } .demo { min-height: max(38rem, calc(100vh - 6.5rem)); } .demo:hover { flex-grow: 1.25; } .facts { grid-template-columns: 1fr 1.6fr; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

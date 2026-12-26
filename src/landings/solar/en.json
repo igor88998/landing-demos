@@ -1,0 +1,131 @@
+{
+  "title": "Dakhove: solar panels for private homes (demo)",
+  "description": "Demo landing page: a solar panel estimate for private homes.",
+  "demoNote": "Demo project: the company is fictional and requests are not sent anywhere.",
+  "languageLabel": "Page language",
+  "brand": "Dakhove",
+  "heading": "Solar panels sized to the power you use",
+  "lead": "Look at your last electricity bill, move the slider and find out how many panels your home needs.",
+  "cta": "Request an estimate",
+  "calculator": {
+    "label": "How much electricity do you use a month?",
+    "unit": "kWh",
+    "results": [
+      [
+        "count",
+        "Panels",
+        "pcs"
+      ],
+      [
+        "power",
+        "Power",
+        "kW"
+      ],
+      [
+        "area",
+        "Roof area",
+        "m²"
+      ]
+    ],
+    "note": "Approximate: 1 kW of panels gives about 1,150 kWh a year. Region, roof angle and shade change it."
+  },
+  "steps": {
+    "title": "From request to electricity",
+    "items": [
+      [
+        "Phone call",
+        "We ask about your usage, roof type and address."
+      ],
+      [
+        "Roof survey",
+        "An engineer measures the roof and checks the wiring and tree shade."
+      ],
+      [
+        "Installation",
+        "We fit the panels, connect the inverter and show you how to track output."
+      ]
+    ]
+  },
+  "included": {
+    "title": "What the price includes",
+    "items": [
+      [
+        "Design",
+        "A panel layout for your roof."
+      ],
+      [
+        "Equipment",
+        "Panels, inverter, mounts and cables."
+      ],
+      [
+        "Installation",
+        "The crew’s work and the clean-up after it."
+      ],
+      [
+        "App",
+        "Production and usage on your phone."
+      ]
+    ]
+  },
+  "faq": {
+    "title": "Questions before installation",
+    "items": [
+      [
+        "Do panels work in winter?",
+        "Yes, but they produce less: days are shorter and the sun is lower. The calculator uses a yearly average."
+      ],
+      [
+        "Will I have power during a grid outage?",
+        "Only if the system has a battery and a hybrid inverter. Mention it on the call and we will add them to the estimate."
+      ],
+      [
+        "Which roofs are suitable?",
+        "Pitched or flat, as long as the roof can carry the panels. The engineer checks this during the survey."
+      ]
+    ]
+  },
+  "form": {
+    "title": "Request an exact estimate",
+    "intro": "Leave your number. The usage you set in the calculator is sent with the request.",
+    "name": {
+      "label": "Name",
+      "error": "Enter your name, at least 2 letters"
+    },
+    "phone": {
+      "label": "Phone",
+      "hint": "For example, +359 88 123 4567",
+      "error": "Check the number: it needs 9 to 15 digits"
+    },
+    "submit": "Request an estimate",
+    "busy": "Sending…",
+    "error": "The request was not sent. Check your connection and try again.",
+    "successTitle": "The form works",
+    "successText": "This is a demo, so the data stayed in your browser. On a live page the CRM would receive this request:"
+  },
+  "footer": "A demo landing page by Igor Makoviichuk. Dakhove does not exist.",
+  "homeLabel": "All demos",
+  "year": {
+    "title": "Summer makes up for winter",
+    "text": "In summer the panels produce more than you use, in winter less. Over the year the system covers the usage you set.",
+    "best": "July",
+    "worst": "December",
+    "unit": "kWh",
+    "usage": "Your monthly usage",
+    "production": "Panel output",
+    "note": "The monthly split is approximate.",
+    "months": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ]
+  }
+}
